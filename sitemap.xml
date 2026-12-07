@@ -3,76 +3,76 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     
     <url>
-        <loc>http://localhost:1313/</loc>
+        <loc>http://ahmed-aljabri.github.io/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/congestion-control/</loc>
+        <loc>http://ahmed-aljabri.github.io/tags/congestion-control/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/networking/</loc>
+        <loc>http://ahmed-aljabri.github.io/tags/networking/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/notes/</loc>
+        <loc>http://ahmed-aljabri.github.io/notes/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/protocols/</loc>
+        <loc>http://ahmed-aljabri.github.io/tags/protocols/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/</loc>
+        <loc>http://ahmed-aljabri.github.io/tags/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/tcp/</loc>
+        <loc>http://ahmed-aljabri.github.io/tags/tcp/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/notes/abc/to-abc-or-not-to-abc/</loc>
+        <loc>http://ahmed-aljabri.github.io/notes/abc/to-abc-or-not-to-abc/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/about/</loc>
+        <loc>http://ahmed-aljabri.github.io/about/</loc>
         <lastmod>2026-01-07T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/posts/dethroningtcpfromtheweb/</loc>
+        <loc>http://ahmed-aljabri.github.io/posts/dethroningtcpfromtheweb/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/http3/</loc>
+        <loc>http://ahmed-aljabri.github.io/tags/http3/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/posts/</loc>
+        <loc>http://ahmed-aljabri.github.io/posts/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/quic/</loc>
+        <loc>http://ahmed-aljabri.github.io/tags/quic/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/categories/</loc>
+        <loc>http://ahmed-aljabri.github.io/categories/</loc>
     </url>
     
     <url>
-        <loc>http://localhost:1313/cv/</loc>
+        <loc>http://ahmed-aljabri.github.io/cv/</loc>
     </url>
     
 </urlset>
