@@ -3,79 +3,79 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     
     <url>
-        <loc>http://localhost:1313/projects/tarr-ns3/</loc>
+        <loc>https://ahmedaljabri.blog/projects/tarr-ns3/</loc>
     </url>
     
     <url>
-        <loc>http://localhost:1313/</loc>
+        <loc>https://ahmedaljabri.blog/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/congestion-control/</loc>
+        <loc>https://ahmedaljabri.blog/tags/congestion-control/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/networking/</loc>
+        <loc>https://ahmedaljabri.blog/tags/networking/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/notes/</loc>
+        <loc>https://ahmedaljabri.blog/notes/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/protocols/</loc>
+        <loc>https://ahmedaljabri.blog/tags/protocols/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/</loc>
+        <loc>https://ahmedaljabri.blog/tags/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/tcp/</loc>
+        <loc>https://ahmedaljabri.blog/tags/tcp/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/notes/abc/to-abc-or-not-to-abc/</loc>
+        <loc>https://ahmedaljabri.blog/notes/abc/to-abc-or-not-to-abc/</loc>
         <lastmod>2026-04-05T00:00:00+00:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/posts/dethroningtcpfromtheweb/</loc>
+        <loc>https://ahmedaljabri.blog/posts/dethroningtcpfromtheweb/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/http3/</loc>
+        <loc>https://ahmedaljabri.blog/tags/http3/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/posts/</loc>
+        <loc>https://ahmedaljabri.blog/posts/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/tags/quic/</loc>
+        <loc>https://ahmedaljabri.blog/tags/quic/</loc>
         <lastmod>2023-12-23T10:23:33+04:00</lastmod>
     </url>
     
     <url>
-        <loc>http://localhost:1313/categories/</loc>
+        <loc>https://ahmedaljabri.blog/categories/</loc>
     </url>
     
     <url>
-        <loc>http://localhost:1313/cv/</loc>
+        <loc>https://ahmedaljabri.blog/cv/</loc>
     </url>
     
     <url>
-        <loc>http://localhost:1313/projects/</loc>
+        <loc>https://ahmedaljabri.blog/projects/</loc>
     </url>
     
 </urlset>
